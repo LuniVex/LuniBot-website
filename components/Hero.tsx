@@ -15,7 +15,7 @@ export function Hero({ marks }: { marks: (string | null)[] }) {
     <section data-hero="" data-moment={OPENING} className="px-5 pb-16 pt-24 md:pb-24 md:pt-28">
       <div className="mx-auto grid max-w-page items-center gap-x-10 gap-y-12 md:min-h-[calc(100svh-15rem)] md:grid-cols-[5fr_4fr]">
         <div>
-          <Enter><p className="t-small mb-6 flex items-center gap-2 font-mono text-fg-3"><Crescent size={14} className="text-fg-2" />LuniVex · LuniBot<MomentLabel phase={OPENING} className="ml-3" /></p></Enter>
+          <Enter><p className="t-small mb-6 flex items-center gap-2 font-mono text-fg-3"><Crescent size={14} className="text-fg-2" />Asterhelion · Freehold<MomentLabel phase={OPENING} className="ml-3" /></p></Enter>
           <Headline text="Discord bots you run yourself." className="t-hero max-w-[12ch]" />
           <Enter>
             <p className="t-lead mt-6 max-w-[30ch] text-fg-2">

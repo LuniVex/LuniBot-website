@@ -1,6 +1,6 @@
 /*
  * SplitText from React Bits (https://github.com/DavidHDev/react-bits), copied unmodified unless noted.
- * Modified for LuniBot: an optional `staggerFn` (delay per piece, in seconds) replaces the even stagger.
+ * Modified for Freehold: an optional `staggerFn` (delay per piece, in seconds) replaces the even stagger.
  * Copyright (c) 2026 David Haz. MIT + Commons Clause licence: see components/bits/LICENSE.md.
  */
 'use client';

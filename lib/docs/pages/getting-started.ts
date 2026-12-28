@@ -12,7 +12,7 @@ export const gettingStarted: DocPage = {
       label: "Overview",
       title: "How the bots work",
       blocks: [
-        p("Each LuniBot bot is a Node.js program that **runs on your own computer or server**. You download its source code, give it a bot token from Discord, start it, and invite it to your server. Nothing runs on our machines for you: there is no account to create and nothing to pay for."),
+        p("Each Freehold bot is a Node.js program that **runs on your own computer or server**. You download its source code, give it a bot token from Discord, start it, and invite it to your server. Nothing runs on our machines for you: there is no account to create and nothing to pay for."),
         p("Discord connects your running copy to your server. While the program runs, the bot is online; when you stop it, the bot goes offline. To keep a bot online all the time, run it on a machine that stays on (see [Running 24/7](/docs/hosting))."),
         table(
           ["Bot", "What it does", "Extra things it needs"],

@@ -3,7 +3,7 @@ import { site } from "@/lib/bots";
 import { Crescent } from "./Moon";
 import { MoonTonight } from "./MoonTonight";
 
-/** The footer: LuniBot by LuniVex, where to go, and the fine print (with tonight's moon), on the page grid. */
+/** The footer: Freehold by Asterhelion, where to go, and the fine print (with tonight's moon), on the page grid. */
 export function Footer() {
   const year = new Date().getFullYear();
   const col = "t-small flex flex-col gap-2";
@@ -18,6 +18,7 @@ export function Footer() {
             <p className="font-mono text-fg-3">Site</p>
             <Link href="/" className={link}>Bots</Link>
             <Link href="/docs" className={link}>Docs</Link>
+            <Link href="/roadmap" className={link}>Roadmap</Link>
             <Link href="/about" className={link}>About</Link>
             <Link href="/about#checking" className={link}>Checking a download</Link>
           </nav>

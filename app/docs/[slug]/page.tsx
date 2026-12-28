@@ -20,7 +20,7 @@ type Props = { params: Promise<{ slug: string }> };
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const doc = getDoc((await params).slug);
   if (!doc) return {};
-  return preview(`/docs/${doc.slug}`, `${doc.title} · LuniBot docs`, doc.summary);
+  return preview(`/docs/${doc.slug}`, `${doc.title} · Freehold docs`, doc.summary);
 }
 
 const pad = (n: number) => String(n).padStart(2, "0");

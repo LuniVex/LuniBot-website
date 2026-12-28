@@ -1,8 +1,8 @@
 {
   "site": {
-    "name": "LuniBot",
+    "name": "Freehold",
     "tagline": "Self-hosted Discord bots. Free, open source, no accounts.",
-    "owner": "LuniVex",
+    "owner": "Asterhelion",
     "githubOwner": "LuniVex",
     "discord": "https://discord.gg/bDXkqcwPWz"
   },
@@ -368,7 +368,57 @@
       }
     }
   ],
+  "roadmap": [
+    {
+      "name": "Modmail tickets",
+      "kind": "update",
+      "slug": "modmail",
+      "stage": "Next",
+      "text": "Open a ticket from a button in a channel as well as by DM, ticket categories with their own staff role and form, closing after a quiet period, and transcripts as web pages."
+    },
+    {
+      "name": "Levels",
+      "kind": "new",
+      "stage": "Next",
+      "text": "XP for messages and time in voice, with role rewards and rank cards you can restyle. No cap on rewards, and nothing earned by sitting muted in a channel."
+    },
+    {
+      "name": "Roles",
+      "kind": "new",
+      "stage": "Next",
+      "text": "Members pick their own roles from buttons, menus or reactions. As many panels as you like, with one-choice, temporary and minimum-account-age options."
+    },
+    {
+      "name": "Alerts",
+      "kind": "new",
+      "stage": "Later",
+      "text": "Posts when a Twitch stream starts or ends, a YouTube video goes up or an RSS feed changes. No limit on how many creators you follow."
+    },
+    {
+      "name": "Events",
+      "kind": "new",
+      "stage": "Later",
+      "text": "Event sign-ups with a time shown in each member's own time zone, repeating events, waiting lists and as many reminders as you need."
+    },
+    {
+      "name": "Stats",
+      "kind": "new",
+      "stage": "Later",
+      "text": "Member counters in channel names, and charts of message and voice activity. The history stays on your machine."
+    },
+    {
+      "name": "Invites",
+      "kind": "new",
+      "stage": "Later",
+      "text": "Shows which invite each member used and who made it, with a leaderboard that leaves out people who joined and left."
+    }
+  ],
   "updates": [
+    {
+      "date": "2026-12-28",
+      "text": "Roadmap added: the bots and updates we plan to work on",
+      "href": "/roadmap"
+    },
     {
       "date": "2026-10-31",
       "text": "Docs added: guides for every bot, from install to troubleshooting",

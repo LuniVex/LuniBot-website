@@ -16,7 +16,7 @@ export const safety: DocPage = {
         list(
           "Keep them only in `.env` or in your host's secret settings.",
           "Never paste them in Discord, in a support request, in a screenshot or in a git repository.",
-          "Nobody from LuniBot will ever ask for them.",
+          "Nobody from Freehold will ever ask for them.",
           "Give each bot its own token. If one leaks, only that bot is affected.",
         ),
         h("If a token or key leaks"),
@@ -47,7 +47,7 @@ export const safety: DocPage = {
       label: "Storage",
       title: "What each bot stores",
       blocks: [
-        p("Everything a bot stores stays in its own folder on your machine. Nothing is uploaded to LuniBot."),
+        p("Everything a bot stores stays in its own folder on your machine. Nothing is uploaded to Freehold."),
         table(
           ["Bot", "Stored on your machine"],
           [

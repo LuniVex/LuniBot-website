@@ -1,6 +1,6 @@
-# LuniBot
+# Freehold
 
-Showcase and download site for LuniVex's self-hosted Discord bots. Each bot has its own page, its own download served from this site, live download counts and upvotes.
+Showcase and download site for Asterhelion's self-hosted Discord bots. Each bot has its own page, its own download served from this site, live download counts and upvotes.
 
 Stack: Next.js 16 (App Router) · TypeScript · Tailwind CSS 4 · GSAP (ScrollTrigger, Flip, SplitText, DrawSVG) · Lenis · Three.js (lazy-loaded) · Upstash Redis. Ready for Vercel. One React Bits component (SplitText) is vendored in `components/bits/` with their licence.
 
@@ -31,7 +31,7 @@ Without Redis connected, the site still works and downloads still work, but the 
 ```
 data/bots.json          Every bot. The one file to edit when adding or changing a bot.
 public/downloads/       The zips the site serves, each with a .sha256 checksum file next to it
-app/                    Pages (/, /bots/[slug], /about, 404) and API routes (/api/*)
+app/                    Pages (/, /bots/[slug], /docs, /roadmap, /about, 404) and API routes (/api/*)
 components/             UI components
 lib/                    Data loading, datastore, analytics, the shared stats store, formatting, motion settings
 scripts/checksums.mjs   Writes the .sha256 files for the zips
@@ -71,6 +71,8 @@ scripts/checksums.mjs   Writes the .sha256 files for the zips
   }
 }
 ```
+
+To plan a bot or an update, add it to `roadmap` in the same file; it shows on `/roadmap`. Remove the entry once the bot moves to `upcoming` or the update ships.
 
 `status` is `active`, `beta` or `archived`. `telemetry` is `"none"` or a sentence saying what leaves the user's machine. `license` is an SPDX ID; `GPL-3.0-only` and `MIT` get a full name and link (see `lib/license.ts`). Bots appear on the hub in the order they appear in this file.
 

@@ -9,7 +9,7 @@ import { licenseInfo } from "@/lib/license";
 export const metadata: Metadata = preview(
   "/about",
   "About, safety and licensing",
-  "What LuniBot is, what the site counts, how to check a download, and the licence of each bot.",
+  "What Freehold is, what the site counts, how to check a download, and the licence of each bot.",
 );
 
 const code = "rounded-ui bg-tile px-1.5 py-0.5 font-mono text-[0.85em]";
@@ -32,7 +32,7 @@ export default function About() {
     <>
       <section data-moment={OPENING} className="px-5 pb-16 pt-32 md:pb-24 md:pt-40">
         <div className="mx-auto max-w-page">
-          <Headline text="About LuniBot" className="t-hero max-w-[16ch]" />
+          <Headline text="About Freehold" className="t-hero max-w-[16ch]" />
           <Enter><p className="t-lead mt-6 max-w-[38ch] text-fg-2">What the site is, what it counts, how to check a download, and how the bots are licensed.</p></Enter>
         </div>
       </section>

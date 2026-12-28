@@ -31,10 +31,10 @@ type Props = { params: Promise<{ slug: string }> };
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const slug = (await params).slug;
   const soon = getUpcoming(slug);
-  if (soon) return preview(`/bots/${soon.slug}`, `${soon.name} (coming soon) · LuniBot`, `${soon.tagline} In testing; not released yet.`);
+  if (soon) return preview(`/bots/${soon.slug}`, `${soon.name} (coming soon) · Freehold`, `${soon.tagline} In testing; not released yet.`);
   const bot = getBot(slug);
   if (!bot) return {};
-  const meta = preview(`/bots/${bot.slug}`, `${bot.name} · LuniBot`, `${bot.tagline} Free to download, ${licenseInfo(bot.license).short} licence, runs on your own machine.`);
+  const meta = preview(`/bots/${bot.slug}`, `${bot.name} · Freehold`, `${bot.tagline} Free to download, ${licenseInfo(bot.license).short} licence, runs on your own machine.`);
   return { ...meta, title: bot.name, description: `${bot.tagline} ${bot.description}`.slice(0, 200) };
 }
 

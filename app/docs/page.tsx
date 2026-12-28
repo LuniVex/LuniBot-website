@@ -10,8 +10,8 @@ import { OPENING } from "@/lib/moon";
 
 export const metadata: Metadata = preview(
   "/docs",
-  "Docs · LuniBot",
-  "Guides for every LuniBot bot: installing, configuring, commands, hosting 24/7, keeping data safe, and fixing problems.",
+  "Docs · Freehold",
+  "Guides for every Freehold bot: installing, configuring, commands, hosting 24/7, keeping data safe, and fixing problems.",
 );
 
 const pad = (n: number) => String(n).padStart(2, "0");

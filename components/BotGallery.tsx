@@ -301,6 +301,7 @@ const Soon = memo(function Soon({ mark }: { mark: string | null }) {
           <PhaseBadge phase="new" className="mt-1" />
           <h3 className="t-tile mt-1">More bots</h3>
           <p className="t-body-lg mt-2 max-w-[40ch] text-fg-2">New ones are in the works. Ideas go in the Discord, at the end of this page.</p>
+          <p className="mt-4"><More href="/roadmap">See the roadmap</More></p>
         </div>
       </div>
     </article>

@@ -64,6 +64,19 @@ export const upcoming = (data.upcoming ?? []) as unknown as UpcomingBot[];
 export interface SiteUpdate { date: string; text: string; href?: string }
 export const updates = (data.updates ?? []) as SiteUpdate[];
 
+/** Planned work, shown on /roadmap in this order (data/bots.json `roadmap`). Bots in `upcoming` are listed there on their own. */
+export interface RoadmapItem {
+  name: string;
+  /** A bot that doesn't exist yet, or a change to a released one. */
+  kind: "new" | "update";
+  /** "Next" or "Later". Never a date. */
+  stage: string;
+  text: string;
+  /** The bot's page, for updates. */
+  slug?: string;
+}
+export const roadmap = data.roadmap as RoadmapItem[];
+
 export const getBot = (slug: string) => bots.find((b) => b.slug === slug);
 export const getUpcoming = (slug: string) => upcoming.find((b) => b.slug === slug);
 export const allTags = () => [...new Set(bots.flatMap((b) => b.tags))].sort();
