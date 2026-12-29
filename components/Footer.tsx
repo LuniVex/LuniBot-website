@@ -26,6 +26,7 @@ export function Footer() {
             <p className="font-mono text-fg-3">Elsewhere</p>
             <a href={`https://github.com/${site.githubOwner}`} target="_blank" rel="noopener noreferrer" className={link}>GitHub</a>
             <a href={site.discord} target="_blank" rel="noopener noreferrer" className={link}>Discord server</a>
+            <Link href="/asterhelion" className={link}>{site.owner} website</Link>
           </nav>
         </div>
         <div className="t-tiny mt-12 flex flex-col gap-2 border-t border-line pt-5 text-fg-3 sm:flex-row sm:justify-between">
